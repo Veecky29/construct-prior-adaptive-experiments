@@ -100,7 +100,7 @@ The default causal forest is an off-the-shelf `CausalForestDML` with 200 trees, 
 
 Framing is not a good main example of that compression. It has no locked Benjamini–Hochberg hit, and the person-level Wave-3 to Wave-4 correlation of \(\tau_{\mathrm{OLS}}\) is 0.015, essentially the same as the forest's 0.018. We report framing as a contrast case in Figure 2, not as the lead exhibit.
 
-![Default-forest versus joint-OLS dispersion of individual effects](figures/fig2_forest_vs_ols_sd.png)
+![Default-forest versus joint-OLS dispersion of individual effects](figures/fig2_dispersion.png)
 
 **Figure 2.** Left: ratio of default-forest individual-effect standard deviations to joint-OLS $\tau(x)$ standard deviations, complete cases, *n* = 1,821. The vertical line is 1.0. Framing is a contrast, not a primary illustration. Right: leaf 5 and leaf 40, each divided by the OLS standard deviation, for the base-rate and redwood experiments.
 
