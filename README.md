@@ -10,8 +10,8 @@
 
 | 路径 | 内容 |
 | --- | --- |
+| [docs/manuscript.md](docs/manuscript.md) | 完整英文工作草稿（摘要、引言、研究设置、研究一、研究二、定价配套、讨论），题目未锁定 |
 | [docs/paper-outline.md](docs/paper-outline.md) | 已定主线的论文提纲（中文） |
-| [docs/introduction-and-setup.md](docs/introduction-and-setup.md) | 引言与研究设置的英文初稿，题目未锁定 |
 | [data/README.md](data/README.md) | 如何获取 Twin-2K-500，以及必须引用的来源 |
 | `src/` | 分析脚本稍后放入；原始数据不放在本仓库 |
 | `logs/` | 本地运行日志，git 忽略 |
