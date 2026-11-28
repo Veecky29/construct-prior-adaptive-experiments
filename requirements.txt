@@ -1,3 +1,2 @@
-# No analysis packages are pinned yet.
-# This repository holds the research-design protocol only.
-# When scoring and replay code is added, pin the packages that code actually imports.
+# Analysis dependencies will be pinned when scripts are added to src/.
+# This file is a placeholder so the repository layout stays explicit.

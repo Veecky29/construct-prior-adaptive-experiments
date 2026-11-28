@@ -1,25 +1,23 @@
-# Language Constructs as Transferable Priors for Adaptive Experiments
+# 数字双胞、异质效应与方法比较
 
-**Working title, provisional.** It will be revised or dropped if the diagnostic in the protocol fails. The title is not a claim that the result is already known.
+**工作标题，尚未锁定。** 本仓库用于一篇面向 *Marketing Science* 的论文草稿与分析代码。仓库的 GitHub 名称仍是建立方案 A 时的 `construct-prior-adaptive-experiments`；当前内容已改为方案 B。如需在 GitHub 上改名，可以以后再改，不必另建仓库。
 
-This repository asks whether language constructs that Banerjee and Urminsky validated on Upworthy headlines can serve as a transferable prior for allocating scarce impressions across headline packages. The intended contribution is a traffic-allocation policy for content experiments, written for *Marketing Science*. It is not a new language model, and it is not a re-estimate of the average click effect of those constructs. The comparison set is a fixed A/B rule, a standard bandit, and LOLA (Ye, Yoganarasimhan, and Zheng), evaluated by offline replay of existing public tests. No new human subjects and no new live experiment are part of the design.
+这项研究只用公开数据，不再招募新被试，也不新调用大模型。数据是 Toubia 等人（2025）发布的 [Twin-2K-500](https://huggingface.co/datasets/LLM-Digital-Twin/Twin-2K-500)（CC BY 4.0）。官方发布里已经带有数字双胞预测。
 
-## How to navigate
+主线是把数字双胞的评价，从题目准确率和平均处理效应的打勾，推进到调节效应和个体处理效应；并在同一套人类数据上比较 OLS、lasso、双重机器学习和默认因果森林，说明现成因果森林何时过平滑。40 个产品的随机价格任务上，混合 logit 与机器学习的比较作为配套证据。我们不先发明新估计器。
 
-| Path | What it is |
+## 怎么读
+
+| 路径 | 内容 |
 | --- | --- |
-| [docs/research-design.md](docs/research-design.md) | The research-design protocol, in Chinese. Read this before writing code. |
-| [data/README.md](data/README.md) | Where to obtain the Upworthy archive and the Banerjee and Urminsky materials. |
-| `src/` | Empty. Scoring and replay code are not written yet. |
-| `logs/` | Empty. Reserved for local run logs. |
-| `requirements.txt` | A placeholder. No analysis stack is pinned. |
+| [docs/paper-outline.md](docs/paper-outline.md) | 已定主线的论文提纲（中文） |
+| [docs/introduction-and-setup.md](docs/introduction-and-setup.md) | 引言与研究设置的英文初稿，题目未锁定 |
+| [data/README.md](data/README.md) | 如何获取 Twin-2K-500，以及必须引用的来源 |
+| `src/` | 分析脚本稍后放入；原始数据不放在本仓库 |
+| `logs/` | 本地运行日志，git 忽略 |
 
-## Data access
+## 数据
 
-The data are not in this repository. Start at [data/README.md](data/README.md).
+原始数据不在本仓库。请看 [data/README.md](data/README.md)。请引用：
 
-- Upworthy Research Archive (2013–2015 headline package tests), including the June 2024 reliability update: <https://osf.io/jd64p/>
-- Banerjee and Urminsky, *Marketing Science* (2025; online 4 November 2024): <https://doi.org/10.1287/mksc.2021.0018>
-- Ye, Yoganarasimhan, and Zheng, LOLA, *Marketing Science* (2025; online 24 March 2025): <https://doi.org/10.1287/mksc.2024.0990>, code at <https://github.com/DDDOH/LLM_News>
-
-Raw files belong on disk under `data/`, which git ignores. Do not commit them.
+Toubia, O., Gui, G. Z., Peng, T., Merlau, D. J., Li, A., and Chen, H. (2025). Database Report: Twin-2K-500: A Data Set for Building Digital Twins of over 2,000 People Based on Their Answers to over 500 Questions. *Marketing Science* 44(6): 1446–1455. https://doi.org/10.1287/mksc.2025.0262

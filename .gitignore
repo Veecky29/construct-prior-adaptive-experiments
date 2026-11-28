@@ -1,10 +1,15 @@
-# Raw and intermediate data. The archive and paper supplements stay local.
+# Raw and intermediate data stay local. Do not commit the Twin-2K-500 release,
+# official publisher PDFs, or large derived extracts.
 data/*
 !data/README.md
+official-pdfs/
+*.parquet
 
-# Run logs
+# Run logs and bulky analysis outputs
 logs/*
 !logs/.gitkeep
+outputs/*
+!outputs/.gitkeep
 
 # Python environments and caches
 .venv/
