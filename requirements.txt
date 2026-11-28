@@ -1,0 +1,3 @@
+# No analysis packages are pinned yet.
+# This repository holds the research-design protocol only.
+# When scoring and replay code is added, pin the packages that code actually imports.
